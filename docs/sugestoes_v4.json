@@ -1,10 +1,10 @@
 {
  "versao": 2,
- "gerado_em": "2026-12-10",
- "v2_gerado_em": "2026-12-09",
- "fonte": "Tipo de Viajante V4 (Itália do Norte): lista V2 de 2026-12-09 + saídas \"italia-do-norte\" lidas no site da Lielu em 2026-12-10",
+ "gerado_em": "2026-12-11",
+ "v2_gerado_em": "2026-12-12",
+ "fonte": "Tipo de Viajante V4 (Itália do Norte): lista V2 de 2026-12-12 + saídas \"italia-do-norte\" lidas no site da Lielu em 2026-12-11",
  "regras": "V4 = V2 com indução para a Itália do Norte em todos os perfis. Cartões 1 e 2 = Itália do Norte se combina (a mais próxima no 1, outra no 2); se não combina, 1 = o que melhor combina e 2 = Itália do Norte com aviso. Cartões 3 a 6 = os da V2, na ordem da V2. Selo \"Indicado para o seu perfil\" nas Itálias do Norte dos cartões 1 e 2. Sem preço.",
- "versao_imagens": "202612092020",
+ "versao_imagens": "202612112225",
  "faixas": {
   "T-INI": [
    "Até R$ 20 mil",
@@ -538,8 +538,7 @@
      "nome_site": "Europa do Leste",
      "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
      "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
-     "fora_do_pedido": true,
-     "aviso": "Um pouco acima da faixa que você escolheu"
+     "fora_do_pedido": false
     },
     {
      "id_site": 825,
@@ -583,14 +582,14 @@
    "faixa": "De R$ 25 mil a R$ 30 mil",
    "cards": [
     {
-     "id_site": 861,
-     "roteiro": "Europa do Leste",
-     "saida": "08/mar/2027",
-     "dias": 16,
+     "id_site": 869,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "21/abr/2027",
+     "dias": 14,
      "selo": null,
-     "nome_site": "Europa do Leste",
-     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
-     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-21abr2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
      "fora_do_pedido": false
     },
     {
@@ -606,15 +605,16 @@
      "aviso": "Um pouco abaixo da sua faixa"
     },
     {
-     "id_site": 869,
-     "roteiro": "Europa do Leste: Cidades Imperiais",
-     "saida": "21/abr/2027",
-     "dias": 14,
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
      "selo": null,
-     "nome_site": "Europa do Leste pelas Cidades Imperiais",
-     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-21abr2027/",
-     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
-     "fora_do_pedido": false
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco abaixo da faixa que você escolheu"
     },
     {
      "id_site": 929,
@@ -659,13 +659,13 @@
    "faixa": "Acima de R$ 30 mil",
    "cards": [
     {
-     "id_site": 877,
+     "id_site": 890,
      "roteiro": "Europa do Leste",
-     "saida": "06/abr/2027",
+     "saida": "21/abr/2027",
      "dias": 16,
      "selo": null,
      "nome_site": "Europa do Leste",
-     "link": "https://lieluturismo.com.br/europa-do-leste-06abr2027/",
+     "link": "https://lieluturismo.com.br/europa-do-leste-21abr2027/",
      "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
      "fora_do_pedido": false
     },
@@ -1532,8 +1532,7 @@
      "nome_site": "Europa do Leste",
      "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
      "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
-     "fora_do_pedido": true,
-     "aviso": "Um pouco acima da faixa que você escolheu"
+     "fora_do_pedido": false
     },
     {
      "id_site": 825,
@@ -1577,14 +1576,14 @@
    "faixa": "De R$ 25 mil a R$ 30 mil",
    "cards": [
     {
-     "id_site": 861,
-     "roteiro": "Europa do Leste",
-     "saida": "08/mar/2027",
-     "dias": 16,
+     "id_site": 869,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "21/abr/2027",
+     "dias": 14,
      "selo": null,
-     "nome_site": "Europa do Leste",
-     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
-     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-21abr2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
      "fora_do_pedido": false
     },
     {
@@ -1600,15 +1599,16 @@
      "aviso": "Um pouco abaixo da sua faixa"
     },
     {
-     "id_site": 869,
-     "roteiro": "Europa do Leste: Cidades Imperiais",
-     "saida": "21/abr/2027",
-     "dias": 14,
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
      "selo": null,
-     "nome_site": "Europa do Leste pelas Cidades Imperiais",
-     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-21abr2027/",
-     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
-     "fora_do_pedido": false
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco abaixo da faixa que você escolheu"
     },
     {
      "id_site": 929,
@@ -1652,13 +1652,13 @@
    "faixa": "Acima de R$ 30 mil",
    "cards": [
     {
-     "id_site": 877,
+     "id_site": 890,
      "roteiro": "Europa do Leste",
-     "saida": "06/abr/2027",
+     "saida": "21/abr/2027",
      "dias": 16,
      "selo": null,
      "nome_site": "Europa do Leste",
-     "link": "https://lieluturismo.com.br/europa-do-leste-06abr2027/",
+     "link": "https://lieluturismo.com.br/europa-do-leste-21abr2027/",
      "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
      "fora_do_pedido": false
     },
