@@ -1,10 +1,10 @@
 {
  "versao": 2,
- "gerado_em": "2026-12-31",
- "v2_gerado_em": "2026-12-31",
- "fonte": "Tipo de Viajante V4 (Itália do Norte): lista V2 de 2026-12-31 + saídas \"italia-do-norte\" lidas no site da Lielu em 2026-12-31",
+ "gerado_em": "2027-01-01",
+ "v2_gerado_em": "2027-01-01",
+ "fonte": "Tipo de Viajante V4 (Itália do Norte): lista V2 de 2027-01-01 + saídas \"italia-do-norte\" lidas no site da Lielu em 2027-01-01",
  "regras": "V4 = V2 com indução para a Itália do Norte em todos os perfis. Cartões 1 e 2 = Itália do Norte se combina (a mais próxima no 1, outra no 2); se não combina, 1 = o que melhor combina e 2 = Itália do Norte com aviso. Cartões 3 a 6 = os da V2, na ordem da V2. Selo \"Indicado para o seu perfil\" nas Itálias do Norte dos cartões 1 e 2. Sem preço.",
- "versao_imagens": "202612311314",
+ "versao_imagens": "202701011335",
  "faixas": {
   "T-INI": [
    "Até R$ 20 mil",
@@ -1104,14 +1104,14 @@
      "fora_do_pedido": false
     },
     {
-     "id_site": 798,
-     "roteiro": "Tailândia",
-     "saida": "19/jan/2027",
-     "dias": 17,
-     "selo": null,
-     "nome_site": "Tailândia – De Bangkok ao Triângulo Dourado e às Praias de Phuket",
-     "link": "https://lieluturismo.com.br/tailandia-jan2027/",
-     "paises": "Tailândia",
+     "id_site": 800,
+     "roteiro": "Uma Mistura de China",
+     "saida": "16/mar/2027",
+     "dias": 20,
+     "selo": "Lançamento",
+     "nome_site": "Uma Mistura de China - Tradição, Cultura e Natureza em 1 só roteiro",
+     "link": "https://lieluturismo.com.br/china-mistura-16mar2027/",
+     "paises": "China",
      "fora_do_pedido": false
     }
    ]
@@ -2062,17 +2062,6 @@
      "aviso": "Saída próxima ao período"
     },
     {
-     "id_site": 798,
-     "roteiro": "Tailândia",
-     "saida": "19/jan/2027",
-     "dias": 17,
-     "selo": null,
-     "nome_site": "Tailândia – De Bangkok ao Triângulo Dourado e às Praias de Phuket",
-     "link": "https://lieluturismo.com.br/tailandia-jan2027/",
-     "paises": "Tailândia",
-     "fora_do_pedido": false
-    },
-    {
      "id_site": 800,
      "roteiro": "Uma Mistura de China",
      "saida": "16/mar/2027",
@@ -2103,6 +2092,17 @@
      "nome_site": "Japão Essencial em Flor – Cerejeiras, Tradições e Monte Fuji",
      "link": "https://lieluturismo.com.br/japao-essencial-nas-cerejeiras-mar2027/",
      "paises": "Japão",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 799,
+     "roteiro": "China Exuberante",
+     "saida": "06/mar/2027",
+     "dias": 20,
+     "selo": null,
+     "nome_site": "China Exuberante com Monte Fubo e Suzhou",
+     "link": "https://lieluturismo.com.br/china-exuberante-mar2027/",
+     "paises": "China",
      "fora_do_pedido": false
     }
    ]
@@ -2625,14 +2625,14 @@
      "fora_do_pedido": false
     },
     {
-     "id_site": 798,
-     "roteiro": "Tailândia",
-     "saida": "19/jan/2027",
-     "dias": 17,
-     "selo": null,
-     "nome_site": "Tailândia – De Bangkok ao Triângulo Dourado e às Praias de Phuket",
-     "link": "https://lieluturismo.com.br/tailandia-jan2027/",
-     "paises": "Tailândia",
+     "id_site": 800,
+     "roteiro": "Uma Mistura de China",
+     "saida": "16/mar/2027",
+     "dias": 20,
+     "selo": "Lançamento",
+     "nome_site": "Uma Mistura de China - Tradição, Cultura e Natureza em 1 só roteiro",
+     "link": "https://lieluturismo.com.br/china-mistura-16mar2027/",
+     "paises": "China",
      "fora_do_pedido": false
     }
    ]
